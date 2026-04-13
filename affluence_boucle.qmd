@@ -41,3 +41,4 @@ donnees_filtrees <- filtrer_trajet(df_velo, boucle = identifiant_boucle)
 plot_distribution_semaine(donnees_filtrees)
 ```
 
+ 
