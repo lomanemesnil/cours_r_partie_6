@@ -1,0 +1,43 @@
+---
+title: "Analyse de l'affluence vélo"
+subtitle: "Étude détaillée pour la boucle sélectionnée"
+date: today
+author: "Lomane Mesnil"
+format: 
+  html:
+    theme: cosmo       
+    toc: true          
+    toc-title: "Sommaire"
+    toc-location: left
+    number-sections: true
+params:
+  boucle: "880"
+---
+
+## Chargement du package
+
+```{r}
+library(firstlib.lomane)
+```
+
+## Q2 : initialisation de la variable boucle
+
+```{r}
+boucle <- 880
+```
+
+## Q3 : utilisation des foncitons filtrer_trajet et plot_distribution_semaine
+
+```{r}
+donnees_filtrees <- filtrer_trajet(df_velo, boucle = boucle)
+plot_distribution_semaine(donnees_filtrees)
+```
+
+## Q4 : utilisation d'un param
+
+```{r}
+identifiant_boucle <- params$boucle
+donnees_filtrees <- filtrer_trajet(df_velo, boucle = identifiant_boucle)
+plot_distribution_semaine(donnees_filtrees)
+```
+
